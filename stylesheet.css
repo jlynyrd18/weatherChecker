@@ -3,6 +3,7 @@ body{
 }
 h1{
     text-align: center;
+    font-size: 53px;
 }
 
 div {
@@ -11,5 +12,9 @@ div {
 }
 
 #container {
+    text-align: center;
+}
+
+.input-container {
     text-align: center;
 }
