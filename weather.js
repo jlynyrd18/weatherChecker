@@ -30,11 +30,11 @@ function displayData(data) {
 
     city.textContent = `Location: ${data.resolvedAddress}`;
     datetime.textContent = `Time: ${data.currentConditions.datetime}`;
-    feelsLike.textContent = `Feels like: ${data.currentConditions.feelslike}`;
-    humidity.textContent = `The humidity is ${data.currentConditions.humidity}`;
+    feelsLike.textContent = `Feels like: ${data.currentConditions.feelslike}°`;
+    humidity.textContent = `The humidity is ${data.currentConditions.humidity}%`;
     sunrise.textContent = `Sunrise today at: ${data.currentConditions.sunrise}`;
     sunset.textContent = `Sunset today at: ${data.currentConditions.sunset}`;
-    temp.textContent = `The current temperature is ${data.currentConditions.temp}`;
+    temp.textContent = `The current temperature is ${data.currentConditions.temp}°`;
 }
 
 locateBtn.addEventListener('click', getData);
